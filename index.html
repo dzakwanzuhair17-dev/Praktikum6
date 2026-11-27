@@ -1,14 +1,76 @@
-
 <!DOCTYPE html>
 <html>
+
 <head>
-    <meta charset="UTF-8">
-    <title>Praktikum 6</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Praktikum 6</title>
 </head>
+
 <body>
+  
+  <h1>BELAJAR JAVASCRIPT</h1>
+  
+  <script>
+    // kode JS
 
-    <h1>Pengolah Nilai Mahasiswa</h1>
 
-    <script src="script.js"></script>
+    const nama = "undertaker";
+    let umur = 19;
+    let nilai = 100;
+    let aktif = true;
+    
+    console.log("Nama:", nama);
+    console.log("Umur:", umur);
+    console.log("Nilai:", nilai);
+    console.log("Status:", aktif);
+    console.log("tipe nilai", typeof nilai);
+    
+    const tugas = 80;
+    const uts = 70;
+    const uas = 90;
+    const akhir = tugas * 0.30 + uts * 0.30 + uas * 0.40;
+    
+    console.log("Nilai akhir:", akhir)
+    console.log(akhir >= 60 ? "Lulus" : "Tidak lulus");
+    
+    
+    // percabangan if else
+    
+    const nilai2 =  92 ;
+    let kategori;
+    
+    if(nilai >= 85){
+      kategori = "A";
+   }
+    else if  (nilai >= 70) {
+      kategori = "B";
+    }
+    else if (nilai >= 60){
+      kategori = "C";
+    }
+    else if (nilai >= 40){
+      kategori= "D";
+    }
+    
+    console.log("nilai:", nilai);
+    console.log("kategori:", kategori);
+
+    
+    // perulangan & fungsi dasar
+    
+    function hitungDiskon (harga, persen) {
+      return harga -(harga * persen / 100);
+    }
+    
+    for(let i = 1; i < 3; i++){
+      const harga = i * 10000;
+      const bayar = hitungDiskon(harga, 10);
+      console.log("barang", i, "Harga:", harga, "Bayar:", bayar)
+    }
+  </script>
+  
+  
 </body>
+
 </html>
